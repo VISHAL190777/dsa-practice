@@ -1,14 +1,19 @@
-%Given an integer num, return the number of digits in num that divide num.
+# LeetCode: Count the Digits That Divide a Number
+# Time: O(d), Space: O(1)
 
-%An integer val divides nums if nums % val == 0
 
-  class Solution(object):
+class Solution(object):
     def countDigits(self, num):
-        c=0
-        t=num
-        while num>0:
-            rem=num%10
-            if(t%rem==0):
-                c+=1
-            num//=10
-        return c
+        original = num
+        count = 0
+
+        while num > 0:
+            digit = num % 10
+
+            # A zero digit cannot be used as a divisor.
+            if digit != 0 and original % digit == 0:
+                count += 1
+
+            num //= 10
+
+        return count

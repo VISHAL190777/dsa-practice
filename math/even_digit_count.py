@@ -1,15 +1,20 @@
-% Given an array nums of integers, return how many of them contain an even number of digits
+# LeetCode: Find Numbers with Even Number of Digits
+# Time: O(total number of digits), Space: O(1)
+
 
 class Solution(object):
     def findNumbers(self, nums):
-        s=0
-        for i in range(len(nums)):
-            c=0
-            t=nums[i]
-            while t>0:
-                rem=t%10
-                c+=1
-                t//=10
-            if(c%2==0):
-                s+=1
-        return s 
+        even_digit_count = 0
+
+        for number in nums:
+            number = abs(number)
+            digit_count = 1 if number == 0 else 0
+
+            while number > 0:
+                digit_count += 1
+                number //= 10
+
+            if digit_count % 2 == 0:
+                even_digit_count += 1
+
+        return even_digit_count

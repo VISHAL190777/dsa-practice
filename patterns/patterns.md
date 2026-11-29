@@ -1,36 +1,22 @@
-# 🧠 DSA Patterns Notes
+# DSA Patterns Notes
 
-## 🔹 1. Brute Force Pattern
+These notes summarize patterns I have used while solving beginner-level problems.
 
-**Idea:** Try all possible combinations using loops.
+## 1. Brute Force
 
-**Used in:**
+**Idea:** Try all possible candidates until the answer is found.
 
-* Two Sum (initial solution)
-* Kids With Candies
-* Smaller Numbers Than Current
+**Examples:** Two Sum (initial approach), Kids With Candies, Smaller Numbers Than Current.
 
-**How to पहचान (identify):**
+**How to identify it:**
+- The problem asks you to check every pair or combination.
+- A straightforward solution uses nested loops.
 
-* “Check every pair”
-* Nested loops
+**Typical complexity:** O(n²) for checking every pair.
 
-**Time Complexity:** O(n²)
+## 2. Digit Extraction
 
----
-
-## 🔹 2. Digit Extraction Pattern
-
-**Idea:** Break a number into digits using `% 10` and `// 10`
-
-**Used in:**
-
-* Palindrome Number
-* Add Digits
-* Count Digits That Divide a Number
-* Even Number of Digits
-
-**Template:**
+**Idea:** Take digits from a number using remainder and integer division.
 
 ```python
 while num > 0:
@@ -38,90 +24,56 @@ while num > 0:
     num //= 10
 ```
 
----
+**Examples:** Palindrome Number, Add Digits, Count Digits That Divide a Number, Even Number of Digits.
 
-## 🔹 3. Counting Pattern
+## 3. Counting
 
-**Idea:** Count something based on a condition
-
-**Used in:**
-
-* Count Odd Numbers
-* Even Digit Count
-* Smaller Numbers Than Current
-
-**Template:**
+**Idea:** Increase a counter whenever a condition is true.
 
 ```python
 count = 0
-for x in nums:
+for value in values:
     if condition:
         count += 1
 ```
 
----
+**Examples:** Count Odd Numbers, Even Digit Count, Smaller Numbers Than Current.
 
-## 🔹 4. Simulation Pattern
+## 4. Simulation
 
-**Idea:** Follow the problem step-by-step
+**Idea:** Follow the instructions in the problem step by step.
 
-**Used in:**
+**Examples:** Fizz Buzz, Add Strings.
 
-* Fizz Buzz
-* Add Strings
+## 5. Comparison
 
----
+**Idea:** Compare values to find which is larger, smaller, or equal.
 
-## 🔹 5. Comparison Pattern
-
-**Idea:** Compare elements with each other
-
-**Used in:**
-
-* Kids With Candies
-* Smaller Numbers Than Current
+**Examples:** Kids With Candies, Smaller Numbers Than Current.
 
 ---
 
-# 🚀 Next Patterns to Learn
+## Patterns to Learn Next
 
-## 🔸 Hashing (IMPORTANT)
+### Hashing
+Store values in a dictionary so that they can be looked up quickly. The optimized Two Sum solution is a useful example.
 
-**Idea:** Store values in dictionary for fast lookup
+### Two Pointers
+Use two indices to process a sequence, often moving them toward each other or in the same direction.
 
-**Example:**
+### Prefix Sum
+Store running totals so that range-sum questions can be answered efficiently.
 
-* Two Sum (optimized)
+## Learning reminders
 
----
+- Start with a solution you understand.
+- Test it with small examples and edge cases.
+- Explain why it works.
+- Analyze time and space complexity.
+- Then look for a more efficient approach.
 
-## 🔸 Two Pointers
+## Current goals
 
-**Idea:** Use two indices instead of nested loops
-
-**Example:**
-
-* Palindrome (string)
-
----
-
-## 🔸 Prefix Sum
-
-**Idea:** Store cumulative sums
-
----
-
-# 🔥 Key Learning
-
-* First solve → Brute Force ✅
-* Then improve → Optimized solution 🚀
-
----
-
-# 📌 My Goal
-
-👉 Move from O(n²) → O(n) solutions
-👉 Start using dictionary (hashmap)
-👉 Recognize patterns quickly
-
----
+- Learn when a dictionary can replace repeated searching.
+- Recognize common problem patterns.
+- Improve solutions when the constraints require it.
