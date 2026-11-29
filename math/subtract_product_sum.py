@@ -1,12 +1,16 @@
-% Given an integer number n, return the difference between the product of its digits and the sum of its digits
+# LeetCode: Subtract the Product and Sum of Digits of an Integer
+# Time: O(d), Space: O(1)
+
 
 class Solution(object):
     def subtractProductAndSum(self, n):
-        pro=1
-        sum=0
-        while n>0:
-            rem=n%10
-            pro*=rem
-            sum+=rem
-            n//=10
-        return pro-sum
+        product = 1
+        digit_sum = 0
+
+        while n > 0:
+            digit = n % 10
+            product *= digit
+            digit_sum += digit
+            n //= 10
+
+        return product - digit_sum
