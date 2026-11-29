@@ -1,12 +1,20 @@
-% Given an integer num, repeatedly add all its digits until the result has only one digit, and return it
+# LeetCode: Add Digits
+# Repeatedly add the digits until one digit remains.
+# Time: O(d^2) in the simple repeated-sum approach, Space: O(1)
+
 
 class Solution(object):
     def addDigits(self, num):
-        while num>=10:
-            s=0
-            while num>0:
-                rem=num%10
-                s+=rem
-                num//=10
-            num=s
+        num = abs(num)
+
+        while num >= 10:
+            digit_sum = 0
+
+            while num > 0:
+                digit = num % 10
+                digit_sum += digit
+                num //= 10
+
+            num = digit_sum
+
         return num
