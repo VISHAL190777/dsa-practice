@@ -1,4 +1,7 @@
-%Given two non-negative integers low and high. Return the count of odd numbers between low and high (inclusive)
+# LeetCode: Count Odd Numbers in an Interval Range
+# Time: O(1), Space: O(1)
+
+
 class Solution(object):
     def countOdds(self, low, high):
-         return (high + 1) // 2 - low // 2
+        return (high + 1) // 2 - low // 2
